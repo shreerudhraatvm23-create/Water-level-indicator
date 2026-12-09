@@ -420,7 +420,10 @@ GND  ---| GND                |
 
 ---
 
-## Expected Output
+##  Output
+
+<img width="656" height="200" alt="IMG_20261209_110913" src="https://github.com/user-attachments/assets/0a46e40b-cf0e-4771-9ba0-211db5e47a6b" />
+
 
 ### Low Water Level
 
